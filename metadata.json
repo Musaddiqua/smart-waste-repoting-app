@@ -1,0 +1,9 @@
+{
+  "name": "Smart Waste Reporting App",
+  "description": "An AI-powered app to report and manage waste, promoting community hygiene.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
